@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Computer Science student with three deployed ML applications
+- 🎓 Computer Science student with four deployed ML applications
 - 📊 Focused on predictive modeling, feature engineering and full-cycle data science
 - 💬 I like turning model outputs into clear insights for both technical and non-technical audiences
 
